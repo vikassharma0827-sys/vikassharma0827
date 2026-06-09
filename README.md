@@ -1,12 +1,12 @@
-Hi, I’m Vikas 👋
+Hi, I’m Vikas Sharma 👋
 
 🎓 MCA Student
 
-💻 Learning Java, Python, SQL and DSA
+💻 Passionate about Software Development and Problem Solving
 
-🚀 Interested in Software Development and Web Development
+🌱 Currently Learning Java, Python, SQL and Data Structures & Algorithms
 
-Skills
+🚀 Skills
 
 * Java
 * Python
@@ -14,21 +14,26 @@ Skills
 * Git & GitHub
 * MS Office
 
-Projects
+📚 Education
+
+* Master of Computer Applications (MCA)
+* Bachelor of Science (B.Sc. PCM) | CGPA: 7.26
+
+🛠️ Projects
 
 E-Commerce Website
 
 * Developed an e-commerce website project.
-* Used HTML, CSS, JavaScript and database concepts.
+* Focused on user-friendly design and functionality.
 
-Education
+🎯 Current Goals
 
-* MCA (Pursuing)
-* B.Sc. PCM (CGPA: 7.26)
+* Improve DSA skills
+* Build real-world projects
+* Contribute to open-source projects
 
-Contact
+📫 Connect With Me
 
-* LinkedIn: Add your LinkedIn profile link
-* Email: Add your email address
+* GitHub: https://github.com/Vikassharma0827-sys
 
-⭐ Always learning and building new projects.
+⭐ Always learning new technologies and building useful projects.
